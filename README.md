@@ -22,3 +22,4 @@ This proxy list is collected from the list of proxies available on the Internet.
     ```
     
     
+http://66.252.54.34:80
